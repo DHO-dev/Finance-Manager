@@ -1,2 +1,2 @@
 # Finance-Manager
-Comptabilité automatique des financement
+Comptabilité automatique des financements
