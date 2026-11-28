@@ -1,2 +1,3 @@
 # Finance-Manager
-Comptabilité automatique des financements
+Comptabilité automatique des financements  
+https://dho-dev.github.io/Finance-Manager/
